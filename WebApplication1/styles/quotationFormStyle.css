@@ -1,0 +1,74 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
+}
+
+.container {
+    width: 80%;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Dropdown styling */
+select, .aspNetDisabled {
+    padding: 8px 10px;
+    width: 250px;
+    font-size: 14px;
+    border-radius: 4px;
+    border: 1px solid #888;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+select:hover {
+    border-color: #555;
+}
+
+/* GridView styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background: #2d89ef;
+    color: white;
+    padding: 10px;
+    text-align: left;
+    font-size: 15px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    font-size: 14px;
+}
+
+tr:hover td {
+    background-color: #f2f7ff;
+}
+
+/* TextBox styling inside GridView */
+.grid-textbox {
+    width: 85px;
+    padding: 5px;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+.grid-textbox:focus {
+    border-color: #2d89ef;
+    outline: none;
+}

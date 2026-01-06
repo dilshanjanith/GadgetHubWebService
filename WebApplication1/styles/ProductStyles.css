@@ -1,0 +1,53 @@
+﻿.product-grid {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial;
+}
+
+.product-grid th {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+.product-grid td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+.addToCartBtn {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.addToCartBtn:hover {
+    background-color: #218838;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+.dropdown-custom {
+    width: 250px !important;         
+    padding: 6px 8px;
+    font-size: 14px;
+    border: 1px solid #888;
+    border-radius: 4px;
+    background-color: #fff;
+    color: #333;
+    cursor: pointer;
+}
+
+/* Hover effect */
+.dropdown-custom:hover {
+    border-color: #2d89ef;            
+    background-color: #f0f6ff;       
+}
+
+

@@ -1,0 +1,28 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.form-container {
+    text-align: center;
+}
+
+.form-container input[type="text"] {
+    padding: 8px;
+    width: 250px;
+    margin-bottom: 10px;
+}
+
+.form-container input[type="submit"] {
+    padding: 8px 16px;
+    cursor: pointer;
+}
+.form-container label {
+    padding: 8px;
+    margin-bottom: 10px;
+}
